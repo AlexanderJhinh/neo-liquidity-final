@@ -9,6 +9,23 @@ lượng chào có thể bao phủ khối lượng dự kiến đến đâu, ở
 19, 20 và 23/11; giữ nguyên và công bố khoảng thiếu của ngày 23/11.
 Không thu bổ sung và không điền bù. Báo cáo và video là bước hoàn thiện tiếp theo.
 
+### Mở Terminal đúng thư mục sau khi giải nén
+
+Sau khi giải nén ZIP tải từ GitHub, mở các thư mục bên trong
+đến khi thấy đồng thời:
+
+- README.md
+- requirements.txt
+- prepare_sample.py
+- upgrade_v2
+
+Tại thư mục này, bấm thanh địa chỉ của File Explorer,
+gõ powershell rồi nhấn Enter để mở PowerShell đúng vị trí.
+
+Sau đó mới chạy các lệnh cài đặt bên dưới.
+Nếu báo không tìm thấy requirements.txt, kiểm tra lại thư mục
+Terminal đang đứng; không cần cài lại Python.
+
 ## Cài đặt và mở sản phẩm trên Windows
 
 Cần Python **3.12**. Giải nén ZIP, mở PowerShell tại thư mục chứa README này,
