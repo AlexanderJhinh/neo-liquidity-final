@@ -1,0 +1,14 @@
+.venv/
+.venv_check/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+data/
+upgrade_v2/data/
+*.db-wal
+*.db-shm
+*.db-journal
