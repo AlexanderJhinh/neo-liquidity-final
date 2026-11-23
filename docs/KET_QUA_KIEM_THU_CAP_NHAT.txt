@@ -1,0 +1,14 @@
+KẾT QUẢ KIỂM TRA BẢN CẬP NHẬT
+
+34 kiểm thử tự động: OK (dữ liệu dựng, SQLite tạm, kiểm tra giao diện bằng AppTest).
+Gồm 28 bài cũ, 5 bài hồi quy truy vấn ngày/khung giờ và 1 bài thao tác bảng nhiều ngày.
+Đã kiểm tra ngày cũ vẫn truy vấn được sau 10.005 bản mới hơn.
+
+Đối chiếu thêm bằng SQLite thật người thực hiện gửi ngày 17/11/2026:
+- Đọc REST vẫn chọn được ngày 04/11/2026.
+- Chuyển sang WebSocket và tổng hợp 11:05–11:25 UTC+7: 5 hàng cho 5 mã, tổng 2.785 bản.
+- Số bản trong khung khớp truy vấn SQL độc lập.
+- Hash SQLite trước/sau không đổi.
+
+Bản thử này không mở kết nối NEO mới, không chứng minh đã thu thêm phiên hoặc ổn định dài hạn.
+Người thực hiện chạy lại run_tests.py trên Windows sau khi cập nhật và lưu log bản nộp.

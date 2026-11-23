@@ -1,0 +1,5 @@
+Bank Liquidity Lab 1.0.0
+Code and data freeze: 2026-11-23
+Historical NEO snapshot: 20669 WebSocket + 7 REST records
+5 collection dates; incomplete coverage on 2026-11-23 is retained and disclosed.
+Report and demonstration video pending.

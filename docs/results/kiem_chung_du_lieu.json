@@ -1,0 +1,189 @@
+{
+  "snapshot_sha256": "80fd8255a105c01a70bb0086dfeed30bb3499c001c054c2c317af4874de78a07",
+  "websocket_records": 20669,
+  "rest_records": 7,
+  "days": 5,
+  "independent_simulations_checked": 41338,
+  "raw_decode_mismatches": 0,
+  "financial_mismatches": 0,
+  "common_window": "[11:05,11:25) UTC+7",
+  "read_only_verified": true,
+  "scope": "Internal consistency of observed data; not proof of complete market events",
+  "collector_runs": [
+    {
+      "status": "completed",
+      "started_at": "2026-11-17T11:03:10.474105+07:00",
+      "symbols": [
+        "ACB",
+        "MBB",
+        "TCB",
+        "VPB",
+        "STB"
+      ],
+      "saved": 168,
+      "repeated": 22,
+      "malformed": 0,
+      "other": 0,
+      "reconnects": 0,
+      "per_symbol": {
+        "ACB": 10,
+        "MBB": 62,
+        "TCB": 31,
+        "VPB": 16,
+        "STB": 49
+      },
+      "last_record_at": "2026-11-17T11:04:10.340310+07:00",
+      "last_error": null
+    },
+    {
+      "status": "completed",
+      "started_at": "2026-11-17T11:05:21.066005+07:00",
+      "symbols": [
+        "ACB",
+        "MBB",
+        "TCB",
+        "VPB",
+        "STB"
+      ],
+      "saved": 3574,
+      "repeated": 548,
+      "malformed": 0,
+      "other": 0,
+      "reconnects": 0,
+      "per_symbol": {
+        "ACB": 298,
+        "MBB": 1192,
+        "TCB": 784,
+        "VPB": 489,
+        "STB": 811
+      },
+      "last_record_at": "2026-11-17T11:35:20.570398+07:00",
+      "last_error": null
+    },
+    {
+      "status": "completed",
+      "started_at": "2026-11-17T12:37:10.169371+07:00",
+      "symbols": [
+        "ACB",
+        "MBB",
+        "TCB",
+        "VPB",
+        "STB"
+      ],
+      "saved": 1514,
+      "repeated": 259,
+      "malformed": 0,
+      "other": 0,
+      "reconnects": 0,
+      "per_symbol": {
+        "ACB": 178,
+        "MBB": 483,
+        "TCB": 340,
+        "VPB": 300,
+        "STB": 213
+      },
+      "last_record_at": "2026-11-17T13:07:10.051999+07:00",
+      "last_error": null
+    },
+    {
+      "status": "error",
+      "started_at": "2026-11-18T11:00:25.905577+07:00",
+      "symbols": [
+        "ACB",
+        "MBB",
+        "TCB",
+        "VPB",
+        "STB"
+      ],
+      "saved": 2995,
+      "repeated": 395,
+      "malformed": 0,
+      "other": 0,
+      "reconnects": 0,
+      "per_symbol": {
+        "ACB": 189,
+        "MBB": 942,
+        "TCB": 965,
+        "VPB": 605,
+        "STB": 294
+      },
+      "last_record_at": "2026-11-18T11:29:15.621944+07:00",
+      "last_error": "WebSocketConnectionClosedException"
+    },
+    {
+      "status": "completed",
+      "started_at": "2026-11-19T11:00:45.039129+07:00",
+      "symbols": [
+        "ACB",
+        "MBB",
+        "TCB",
+        "VPB",
+        "STB"
+      ],
+      "saved": 4184,
+      "repeated": 410,
+      "malformed": 0,
+      "other": 0,
+      "reconnects": 0,
+      "per_symbol": {
+        "ACB": 595,
+        "MBB": 1246,
+        "TCB": 854,
+        "VPB": 1158,
+        "STB": 331
+      },
+      "last_record_at": "2026-11-19T11:30:21.828913+07:00",
+      "last_error": null
+    },
+    {
+      "status": "completed",
+      "started_at": "2026-11-20T11:00:08.053098+07:00",
+      "symbols": [
+        "ACB",
+        "MBB",
+        "TCB",
+        "VPB",
+        "STB"
+      ],
+      "saved": 4998,
+      "repeated": 639,
+      "malformed": 0,
+      "other": 0,
+      "reconnects": 0,
+      "per_symbol": {
+        "ACB": 550,
+        "MBB": 1288,
+        "TCB": 943,
+        "VPB": 1699,
+        "STB": 518
+      },
+      "last_record_at": "2026-11-20T11:29:57.740006+07:00",
+      "last_error": null
+    },
+    {
+      "status": "completed",
+      "started_at": "2026-11-23T11:00:09.560364+07:00",
+      "symbols": [
+        "ACB",
+        "MBB",
+        "TCB",
+        "VPB",
+        "STB"
+      ],
+      "saved": 3236,
+      "repeated": 455,
+      "malformed": 0,
+      "other": 0,
+      "reconnects": 1,
+      "per_symbol": {
+        "ACB": 420,
+        "MBB": 1234,
+        "TCB": 681,
+        "VPB": 668,
+        "STB": 233
+      },
+      "last_record_at": "2026-11-23T11:29:59.139546+07:00",
+      "last_error": "WebSocketConnectionClosedException"
+    }
+  ]
+}

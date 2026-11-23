@@ -1,0 +1,2 @@
+# Cai tu thu muc goc de dung cung bo phu thuoc voi ung dung.
+-r upgrade_v2/requirements.txt

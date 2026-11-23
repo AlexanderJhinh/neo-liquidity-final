@@ -1,0 +1,21 @@
+{
+  "source": "NEO data collected by the project author; snapshot supplied on 2026-11-23",
+  "synthetic": false,
+  "sha256": "80fd8255a105c01a70bb0086dfeed30bb3499c001c054c2c317af4874de78a07",
+  "websocket_records": 20669,
+  "rest_records": 7,
+  "by_vietnam_day": {
+    "2026-11-17": 5256,
+    "2026-11-18": 2995,
+    "2026-11-19": 4184,
+    "2026-11-20": 4998,
+    "2026-11-23": 3236
+  },
+  "common_window": "[11:05,11:25) UTC+7",
+  "raw_decode_mismatches": 0,
+  "scope": "Historical observations only, not full trading sessions; gap on 2026-11-23 retained",
+  "compressed_file": "liquidity_sample.db.gz",
+  "compressed_sha256": "ae859082ed7a22258b72a23a798b6ca3059849e5e96794a7cfec579c7d559c6a",
+  "dataset_status": "frozen_2026-11-23",
+  "future_collection_planned": false
+}
